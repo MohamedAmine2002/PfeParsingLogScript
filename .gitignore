@@ -1,0 +1,19 @@
+# Logs & archives
+*.log
+*.tar
+*.tar.gz
+*.tar.xz
+
+# Dossiers de logs
+ww11/
+ww12/
+ww13/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store

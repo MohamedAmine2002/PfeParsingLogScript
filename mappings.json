@@ -1,0 +1,40 @@
+{
+    "card_type_dict": {
+        "a0 00 00 00 03": "Visa",
+        "a0 00 00 00 04": "MasterCard",
+        "a0 00 00 00 25": "American Express",
+        "a0 00 00 00 65": "JCB (Japan Credit Bureau)",
+        "a0 00 00 00 99": "Carte Bancaire (CB)",
+        "a0 00 00 01 21 10": "UnionPay",
+        "a0 00 00 00 03 10 10": "Visa Electron",
+        "a0 00 00 00 04 30 60": "Maestro",
+        "a0 00 00 00 04 60 00": "MasterCard Debit",
+        "a0 00 00 00 03 20 10": "Visa Interlink"
+    },
+    "transaction_type_dict": {
+        "40 00 20 17 00 06 30 30 30 30 30 30": [
+            "Successful Transaction",
+            "sale"
+        ],
+        "40 00 20 17 00 06 32 30 30 30 30 30": [
+            "Successful Transaction",
+            "refund"
+        ],
+        "40 00 20 17 00 06 35 36 30 30 30 30": [
+            "Successful Transaction",
+            "cancel sale"
+        ],
+        "40 00 20 17 00 06 35 36 32 30 30 30": [
+            "Successful Transaction",
+            "cancel refund"
+        ],
+        "40 00 20 17 00 06 35 37 30 30 30 30": [
+            "Failed Transaction",
+            "sale"
+        ],
+        "40 00 20 17 00 06 35 37 32 30 30 30": [
+            "Failed Transaction",
+            "refund"
+        ]
+    }
+}
